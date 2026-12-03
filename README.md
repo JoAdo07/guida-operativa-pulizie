@@ -1,4 +1,4 @@
-# Guida operativa di pulizia · Global Behring
+# OPERA GUIDA PERSONALE
 
 Strumento unico di comunicazione tra responsabili e dipendenti, su GitHub Pages (file statici).
 
